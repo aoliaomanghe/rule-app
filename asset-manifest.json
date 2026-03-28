@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/rule-app/static/css/main.e6c13ad2.css",
+    "main.js": "/rule-app/static/js/main.47adea5c.js",
+    "static/js/453.66c1cdad.chunk.js": "/rule-app/static/js/453.66c1cdad.chunk.js",
+    "index.html": "/rule-app/index.html",
+    "main.e6c13ad2.css.map": "/rule-app/static/css/main.e6c13ad2.css.map",
+    "main.47adea5c.js.map": "/rule-app/static/js/main.47adea5c.js.map",
+    "453.66c1cdad.chunk.js.map": "/rule-app/static/js/453.66c1cdad.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.47adea5c.js"
+  ]
+}
